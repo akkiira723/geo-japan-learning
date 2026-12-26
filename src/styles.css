@@ -538,6 +538,22 @@ rt {
   background: var(--mint-faint);
 }
 
+/* 画像の読み込み待ち: カードの高さが潰れないよう枠を確保して状態を表示 */
+.flashcard-img-pending {
+  min-height: 40vh;
+  border-radius: 12px;
+  background: var(--mint-faint);
+}
+.flashcard-img-pending img { visibility: hidden; height: 0; }
+.flashcard-img-status {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
 .flashcard-img-nav {
   position: absolute;
   bottom: 8px;
